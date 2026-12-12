@@ -3,13 +3,13 @@
    Real-Time PHP Error + HTTP Log Ingestion
    Field-Aware Sigma Engine + Evidence Store
 ========================================================
-[*] [Yara] 2 YAML dosyasi bulundu.
-    -> Yüklendi: Generic PHP Web Shell Indicators (sig-webshell-local)
-    -> Yüklendi: Potential PHP2Shell Exploitation Attempt (sig-php2shell-local)
-[+] [Yara] Toplam 2 kural yüklendi.
-Access log : ...\logs\access.log
-PHP err log: ...\logs\php_error.log
-Tehdit avciligi aktif. Durdurmak için bir tusa basin...
+[*] [Yara] 2 YAML files found.
+    -> Uploaded: Generic PHP Web Shell Indicators (sig-webshell-local)
+    -> Loaded: Potential PHP2Shell Exploitation Attempt (sig-php2shell-local)
+[+] [Yara] A total of 2 rules were loaded.
+Access log: ...\logs\access.log
+PHP error log: ...\logs\php_error.log
+Threat hunting is active. Press any key to stop...
 
 <img width="1639" height="751" alt="f1" src="https://github.com/user-attachments/assets/4de52941-e830-4c80-9cf5-49eff3bea9c5" />
 (TRS4R3N Php2ShellSentine Software With Bridge)
@@ -49,4 +49,5 @@ Burst 5x Attack
 
 TRS4R3N Php2ShellSentinel Software Architecture Diagram
                
-<img width="462" height="571" alt="f15" src="https://github.com/user-attachments/assets/33045b74-3f02-429a-8ea4-33954cb1e9a0" />
+<img width="1280" height="720" alt="professional-cybersecurity-architecture-diagram" src="https://github.com/user-attachments/assets/24df7b7f-b872-41c1-955b-ebcdabfd761f" />
+
